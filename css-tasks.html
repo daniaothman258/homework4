@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Homework - 3 Tasks</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #ffffff;
+        }
+
+        .task-container {
+            margin-bottom: 60px;
+        }
+
+        .task-title {
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        /* ---------------- Task 1: Hover Link Style ---------------- */
+        .custom-link {
+            display: inline-block;
+            padding: 15px 30px;
+            font-size: 24px;
+            font-family: "Times New Roman", Times, serif;
+            color: #1d5987; 
+            text-decoration: none;
+            border: 3px solid #2e7d00; /* الحدود الخضراء */
+            background-color: #ffffff;
+            transition: all 0.3s ease; 
+        }
+
+        /* التأثير عند تمرير الماوس (Hover) */
+        .custom-link:hover {
+            background-color: #2e7d00; /* تحول الخلفية للون الأخضر */
+            color: #ffffff;            /* تحول النص للون الأبيض */
+        }
+
+
+        /* ---------------- Task 2: Yellow List Style ---------------- */
+        .yellow-list-box {
+            background-color: #ffff00; /* الخلفية الصفراء */
+            padding: 15px 10px 15px 40px;
+            width: 70%;
+            box-sizing: border-box;
+        }
+
+        .yellow-list-box ul {
+            margin: 0;
+            padding: 0;
+            list-style-type: none; 
+        }
+
+        .yellow-list-box li {
+            font-size: 18px;
+            margin-bottom: 5px;
+            position: relative;
+            padding-left: 20px;
+            color: #000000;
+        }
+
+        /* صناعة النقاط المربعة الملونة بالبرتقالي/الأحمر */
+        .yellow-list-box li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 6px;
+            width: 8px;
+            height: 8px;
+            background-color: #ff5722; 
+        }
+
+
+        /* ---------------- Task 3: Z-Index Heading Style ---------------- */
+        .heading-wrapper {
+            position: relative;
+            margin-top: 30px;
+        }
+
+        /* المربع الأصفر الموجود خلف النص */
+        .background-box {
+            position: absolute;
+            left: 0;
+            top: -5px;
+            width: 110px;  
+            height: 140px; 
+            background-color: #ffc107; 
+            z-index: -1;   /* إرجاع المربع للخلف باستخدام z-index */
+        }
+
+        .main-heading {
+            font-size: 42px;
+            font-family: "Times New Roman", Times, serif;
+            font-weight: bold;
+            margin: 0 0 15px 0;
+        }
+
+        .sub-text {
+            font-size: 16px;
+            font-family: "Times New Roman", Times, serif;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="task-container">
+        <p class="task-title">Task 1: Before hover & After Hover</p>
+        <a href="#" class="custom-link">This is a link</a>
+    </div>
+
+    <div class="task-container" style="margin-top: 80px;">
+        <p class="task-title">Task 2: Styled List with Background</p>
+        <div class="yellow-list-box">
+            <ul>
+                <li>Coffee</li>
+                <li>Tea</li>
+                <li>Coca Cola</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="task-container" style="margin-top: 80px;">
+        <p class="task-title">Task 3: Heading with background z-index</p>
+        
+        <div class="heading-wrapper">
+            <div class="background-box"></div>
+            <h1 class="main-heading">This is a heading</h1>
+            <p class="sub-text">Because the image has a z-index of -1, it will be placed behind the text.</p>
+        </div>
+    </div>
+
+</body>
+</html>
